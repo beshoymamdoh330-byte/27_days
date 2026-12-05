@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>27 يوم تغيير</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1f2937;--mut:#6b7280;--line:#dbe2ec;--navy:#1f3a5f;--gold:#ffe08a;
+--g1:#5e35b1;--g1m:#b39ddb;--g1t:#f3effa;--g2:#1565c0;--g2m:#90caf9;--g2t:#eaf3fc;--g3:#00796b;--g3m:#80cbc4;--g3t:#e6f5f3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1621;--card:#18212f;--ink:#e6ebf2;--mut:#9aa6b6;--line:#2b384b;--navy:#2a4a78;--gold:#7a5c10;
+--g1t:#2a2340;--g2t:#17283f;--g3t:#12302d}}
+:root[data-theme="dark"]{--bg:#0f1621;--card:#18212f;--ink:#e6ebf2;--mut:#9aa6b6;--line:#2b384b;--navy:#2a4a78;--gold:#7a5c10;--g1t:#2a2340;--g2t:#17283f;--g3t:#12302d}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Tahoma,sans-serif;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+header{background:var(--navy);color:#fff;border-radius:16px;padding:20px;text-align:center}
+header h1{margin:0 0 4px;font-size:26px}
+header p{margin:0;opacity:.85;font-size:14px}
+.start{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:12px;font-size:14px}
+.start input{font:inherit;padding:6px 10px;border-radius:8px;border:2px solid #ffe08a;background:#fff8d6;color:#1f2937}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.card{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line);text-align:center}
+.card .l{color:#fff;font-size:12px;font-weight:700;padding:7px 6px}
+.card .v{font-size:28px;font-weight:700;padding:10px 4px}
+.card .v.t{font-size:18px;padding:17px 4px}
+h2{font-size:17px;margin:22px 0 10px;color:var(--ink)}
+.tablebox{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:760px;text-align:center;font-size:14px}
+th,td{padding:7px 4px;border-bottom:1px solid var(--line);border-inline-start:1px solid var(--line)}
+thead th{color:#fff;font-weight:700}
+thead .sub th{color:#1f2937}
+th.n{background:var(--navy)}
+th.res{background:var(--navy)}
+.sub th.res{background:#bfd0e6}
+td.f{background:#eef2f8;font-weight:700;color:#1f3a5f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) td.f{background:#1d2a3d;color:#cfe0f7}}
+tr.today td.f{outline:2px solid #e65100;outline-offset:-2px}
+tr.full td.k,tr.full td.p{background:var(--gold);font-weight:700}
+td.k,td.p{font-weight:700}
+td.p{min-width:70px}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:3px;overflow:hidden}.bar i{display:block;height:100%;background:#5b9bd5}
+td input[type=checkbox]{width:22px;height:22px;cursor:pointer;vertical-align:middle;margin:0}
+.c1{background:var(--g1t);accent-color:var(--g1)}.c2{background:var(--g2t);accent-color:var(--g2)}.c3{background:var(--g3t);accent-color:var(--g3)}
+td.c1.on{background:var(--g1m)}td.c2.on{background:var(--g2m)}td.c3.on{background:var(--g3m)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) td.c1.on{background:#4a3a7a}:root:not([data-theme="light"]) td.c2.on{background:#1f4a7a}:root:not([data-theme="light"]) td.c3.on{background:#1b5a54}}
+th.h1{background:var(--g1)}th.h2{background:var(--g2)}th.h3{background:var(--g3)}
+.sub th.h1{background:var(--g1m)}.sub th.h2{background:var(--g2m)}.sub th.h3{background:var(--g3m)}
+tfoot td{font-weight:700;color:#1f2937}
+tfoot td.c1{background:var(--g1m)}tfoot td.c2{background:var(--g2m)}tfoot td.c3{background:var(--g3m)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.row{display:grid;grid-template-columns:120px 1fr 48px;gap:8px;align-items:center;margin:7px 0;font-size:14px}
+.track{height:14px;background:var(--line);border-radius:7px;overflow:hidden}.track i{display:block;height:100%;border-radius:7px;transition:width .3s}
+.row b{text-align:start}
+svg{width:100%;height:auto;display:block}
+.note{color:var(--mut);font-size:12px;margin-top:10px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>🔥 27 يوم تغيير</h1>
+  <p>علّم العادات اللي عملتها كل يوم، والنسب بتتحسب لوحدها</p>
+  <div class="start"><label for="start">تاريخ البداية:</label><input type="date" id="start"></div>
+</header>
+
+<div class="cards" id="cards"></div>
+
+<h2>📅 التتبع اليومي</h2>
+<div class="tablebox"><table id="tbl"></table></div>
+
+<div class="grid">
+  <div><h2>📊 نسبة كل عادة</h2><div class="box" id="habbars"></div></div>
+  <div><h2>🧩 نسبة كل قسم</h2><div class="box" id="grpbars"></div></div>
+</div>
+
+<h2>📈 الانضباط يوم بيوم</h2>
+<div class="box"><svg id="line" viewBox="0 0 700 220" role="img" aria-label="نسبة الانضباط اليومية"></svg></div>
+<div class="note" id="savenote">بيانات التقدم بتتحفظ تلقائيًا</div>
+</div>
+
+<script>
+var N = 27;
+var groups = [
+  {n:"🙏 روحياتي", cls:"1", col:"#5e35b1", habits:["صلاة الصبح","قراءة الإنجيل","صلاة الليل"]},
+  {n:"💻 برمجة وتطوير", cls:"2", col:"#1565c0", habits:["مذاكرة C#","Problem Solving","Front End"]},
+  {n:"🧠 نفسي وعقلي", cls:"3", col:"#00796b", habits:["مبسوط 😊","Chess ♟️"]}
+];
+var habits = [];
+groups.forEach(function(g, gi){ g.habits.forEach(function(h){ habits.push({name:h, g:gi}); }); });
+var H = habits.length;
+var state = {start:"", bits:new Array(N*H + 1).join("0")};
+
+function todayStr(){ var d=new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function fmtDate(s, add){ var p=s.split("-"); var d=new Date(+p[0], +p[1]-1, +p[2]+add); return d.toLocaleDateString("ar-EG",{weekday:"short",day:"numeric",month:"numeric"}); }
+function dayDiff(a,b){ var x=a.split("-"), y=b.split("-"); return Math.round((new Date(+y[0],+y[1]-1,+y[2]) - new Date(+x[0],+x[1]-1,+x[2]))/86400000); }
+function on(d,h){ return state.bits.charAt(d*H+h)==="1"; }
+function setBit(d,h,v){ var i=d*H+h; state.bits = state.bits.substring(0,i)+(v?"1":"0")+state.bits.substring(i+1); }
+function pct(x){ return Math.round(x*100)+"%"; }
+function el(t,c,txt){ var e=document.createElement(t); if(c) e.className=c; if(txt!==undefined) e.textContent=txt; return e; }
+
+function stats(){
+  var dayCnt=[], dayFull=0, streak=0, best=0, last=0, total=0, perH=new Array(H).fill(0);
+  for(var d=0; d<N; d++){
+    var c=0; for(var h=0; h<H; h++){ if(on(d,h)){ c++; perH[h]++; } }
+    dayCnt.push(c); total+=c; if(c>0) last=d+1;
+    if(c===H){ dayFull++; streak++; if(streak>best) best=streak; } else streak=0;
+  }
+  var el_ = Math.min(N, Math.max(0, dayDiff(state.start, todayStr())+1));
+  var counted = Math.max(el_, last);
+  return {dayCnt:dayCnt, dayFull:dayFull, best:best, total:total, perH:perH, elapsed:el_,
+          overall: total/(N*H), sofar: counted? Math.min(1,total/(counted*H)) : 0};
+}
+
+function render(){
+  var s = stats();
+  // cards
+  var rating = s.overall>=0.9?"ممتاز 🏆":s.overall>=0.75?"جيد جدًا 💪":s.overall>=0.5?"كويس.. كمّل 👍":"شد حيلك 🔥";
+  var cards = [
+    ["نسبة الانضباط الكلية", pct(s.overall), "#1f3a5f"],
+    ["نسبة الانضباط حتى النهارده", pct(s.sofar), "#2e7d32"],
+    ["الأيام اللي عدّت", s.elapsed+" / "+N, "#5e35b1"],
+    ["أيام كاملة ("+H+"/"+H+")", String(s.dayFull), "#e65100"],
+    ["أطول سلسلة كاملة", String(s.best), "#00796b"],
+    ["التقييم", rating, "#ad1457"]
+  ];
+  var cb = document.getElementById("cards"); cb.textContent="";
+  cards.forEach(function(c,i){
+    var d=el("div","card"); var l=el("div","l",c[0]); l.style.background=c[2];
+    var v=el("div","v"+(i===5?" t":""),c[1]); v.style.color=c[2];
+    d.appendChild(l); d.appendChild(v); cb.appendChild(d);
+  });
+
+  // table
+  var tb = document.getElementById("tbl"); tb.textContent="";
+  var th=el("thead"); var r1=el("tr"), r2=el("tr","sub");
+  var a=el("th","n","اليوم"); a.rowSpan=2; r1.appendChild(a);
+  var b=el("th","n","التاريخ"); b.rowSpan=2; r1.appendChild(b);
+  groups.forEach(function(g){ var x=el("th","h"+g.cls,g.n); x.colSpan=g.habits.length; r1.appendChild(x); g.habits.forEach(function(h){ r2.appendChild(el("th","h"+g.cls,h)); }); });
+  var rs=el("th","res","النتيجة"); rs.colSpan=3; r1.appendChild(rs);
+  ["المنجز","النسبة","سلسلة"].forEach(function(t){ r2.appendChild(el("th","res",t)); });
+  th.appendChild(r1); th.appendChild(r2); tb.appendChild(th);
+  var body=el("tbody"); var streak=0;
+  var td_ = dayDiff(state.start, todayStr());
+  for(var d=0; d<N; d++){
+    var c=s.dayCnt[d]; streak = c===H ? streak+1 : 0;
+    var tr=el("tr", (c===H?"full ":"")+(td_===d?"today":""));
+    tr.appendChild(el("td","f",String(d+1)));
+    tr.appendChild(el("td","f",fmtDate(state.start,d)));
+    habits.forEach(function(h,hi){
+      var td=el("td","c"+groups[h.g].cls+(on(d,hi)?" on":""));
+      var cbx=document.createElement("input"); cbx.type="checkbox"; cbx.checked=on(d,hi);
+      cbx.setAttribute("aria-label","يوم "+(d+1)+" - "+h.name);
+      (function(dd,hh){ cbx.addEventListener("change", function(){ setBit(dd,hh,cbx.checked); render(); save(); }); })(d,hi);
+      td.appendChild(cbx); tr.appendChild(td);
+    });
+    tr.appendChild(el("td","k",String(c)));
+    var p=el("td","p",pct(c/H)); var bar=el("div","bar"); var i=el("i"); i.style.width=(c/H*100)+"%"; bar.appendChild(i); p.appendChild(bar); tr.appendChild(p);
+    tr.appendChild(el("td","k",String(streak)));
+    body.appendChild(tr);
+  }
+  tb.appendChild(body);
+  var tf=el("tfoot"); var f1=el("tr"), f2=el("tr");
+  var l1=el("td","f","المنجز (أيام)"); l1.colSpan=2; f1.appendChild(l1);
+  var l2=el("td","f","النسبة"); l2.colSpan=2; f2.appendChild(l2);
+  habits.forEach(function(h,hi){ f1.appendChild(el("td","c"+groups[h.g].cls,String(s.perH[hi]))); f2.appendChild(el("td","c"+groups[h.g].cls,pct(s.perH[hi]/N))); });
+  tf.appendChild(f1); tf.appendChild(f2); tb.appendChild(tf);
+
+  // bars
+  var hb=document.getElementById("habbars"); hb.textContent="";
+  habits.forEach(function(h,hi){ hb.appendChild(barRow(h.name, s.perH[hi]/N, groups[h.g].col)); });
+  var gb=document.getElementById("grpbars"); gb.textContent="";
+  var pos=0; groups.forEach(function(g){ var n=g.habits.length, sum=0; for(var k=0;k<n;k++) sum+=s.perH[pos+k]; pos+=n; gb.appendChild(barRow(g.n, sum/(n*N), g.col)); });
+
+  // line chart
+  var W=700,Hh=220,L=40,R=12,T=14,Bt=28; var svg=document.getElementById("line"); svg.textContent="";
+  var NS="http://www.w3.org/2000/svg";
+  function mk(n,at){ var e=document.createElementNS(NS,n); for(var k in at) e.setAttribute(k,at[k]); return e; }
+  for(var g=0; g<=4; g++){ var y=T+(Hh-T-Bt)*(1-g/4);
+    svg.appendChild(mk("line",{x1:L,x2:W-R,y1:y,y2:y,stroke:"currentColor","stroke-opacity":".15"}));
+    var tx=mk("text",{x:L-6,y:y+4,"text-anchor":"end","font-size":"11",fill:"currentColor","fill-opacity":".6"}); tx.textContent=(g*25)+"%"; svg.appendChild(tx); }
+  var pts=[]; for(var d=0; d<N; d++){ var x=L+(W-L-R)*(d/(N-1)); var y=T+(Hh-T-Bt)*(1-s.dayCnt[d]/H); pts.push([x,y]);
+    if(d%2===0||d===N-1){ var lb=mk("text",{x:x,y:Hh-10,"text-anchor":"middle","font-size":"10",fill:"currentColor","fill-opacity":".6"}); lb.textContent=String(d+1); svg.appendChild(lb); } }
+  svg.appendChild(mk("polyline",{points:pts.map(function(p){return p[0]+","+p[1];}).join(" "),fill:"none",stroke:"#5b9bd5","stroke-width":"3","stroke-linejoin":"round"}));
+  pts.forEach(function(p,d){ svg.appendChild(mk("circle",{cx:p[0],cy:p[1],r:s.dayCnt[d]===H?5:3.5,fill:s.dayCnt[d]===H?"#e6a800":"#1f3a5f"})); });
+}
+function barRow(label, v, col){
+  var r=el("div","row"); r.appendChild(el("span","",label));
+  var t=el("div","track"); var i=el("i"); i.style.width=(v*100)+"%"; i.style.background=col; t.appendChild(i); r.appendChild(t);
+  r.appendChild(el("b","",pct(v))); return r;
+}
+
+// ---- storage: private db doc when available, otherwise localStorage ----
+var docRef=null, saving=false, again=false, timer=null;
+function lsGet(){ try{ return JSON.parse(localStorage.getItem("tracker27")||"null"); }catch(e){ return null; } }
+function lsSet(){ try{ localStorage.setItem("tracker27", JSON.stringify(state)); }catch(e){} }
+function note(t){ document.getElementById("savenote").textContent=t; }
+function save(){
+  lsSet(); clearTimeout(timer);
+  timer=setTimeout(flush, 500);
+}
+function flush(){
+  if(!docRef) return;
+  if(saving){ again=true; return; }
+  saving=true;
+  docRef.set({start:state.start, bits:state.bits}).then(function(){ note("اتحفظ ✓"); }).catch(function(){ note("اتحفظ على الجهاز ده بس"); }).then(function(){ saving=false; if(again){ again=false; flush(); } });
+}
+function applyLoaded(o){
+  if(o && typeof o.bits==="string" && o.bits.length===N*H){ state.bits=o.bits; }
+  if(o && typeof o.start==="string" && /^\d{4}-\d{2}-\d{2}$/.test(o.start)){ state.start=o.start; }
+}
+document.getElementById("start").addEventListener("change", function(e){ if(e.target.value){ state.start=e.target.value; render(); save(); } });
+
+state.start = "2026-12-05";
+var local = lsGet(); applyLoaded(local);
+document.getElementById("start").value = state.start;
+render();
+
+(async function(){
+  try{
+    if(!window.claude || !claude.use) return;
+    var db = await claude.use("db"), user = await claude.use("user");
+    if(!db || !user) return;
+    var id = await user.id();
+    docRef = db.collection("data/users/"+id).doc("tracker");
+    var snap = await docRef.get();
+    if(snap.exists){ applyLoaded(snap.data()); document.getElementById("start").value=state.start; lsSet(); render(); }
+    else if(local){ flush(); }
+    note("بيانات التقدم بتتحفظ تلقائيًا على حسابك");
+  }catch(e){ /* stay on local storage */ }
+})();
+</script>
+</body>
+</html>
